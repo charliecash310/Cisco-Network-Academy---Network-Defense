@@ -3,7 +3,7 @@
 A structured, end-to-end study and reference repository covering **network defense principles**, **access control**, **firewalls**, **cryptography**, and **cloud security**.  
 This repository mirrors a formal curriculum and is designed for **hands-on learning**, **concept reinforcement**, and **portfolio documentation**.
 
-- [Link to Course](https://www.netacad.com/courses/network-defense?courseLang=en-US&instance_id=cb0847b7-e6fc-4597-bc31-38ddd6b07a2f)
+- [Link to Course/Packet Tracer Labs](https://www.netacad.com/courses/network-defense?courseLang=en-US&instance_id=cb0847b7-e6fc-4597-bc31-38ddd6b07a2f)
 - [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer)
 ---
 
